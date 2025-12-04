@@ -1,0 +1,5 @@
+{
+  "name": "Restaurante Turnos AI",
+  "description": "Aplicación de gestión de turnos para empleados de restaurante con generación automática de horarios mediante Inteligencia Artificial.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante Doña Candy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              cursive: ['Pacifico', 'cursive'],
+            },
+            colors: {
+              chef: '#ef4444',    // red-500
+              waiter: '#3b82f6',  // blue-500
+              bar: '#8b5cf6',     // violet-500
+              manager: '#10b981', // emerald-500
+              cleaning: '#6b7280' // gray-500
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #1f2937; /* Dark Gray (Gray-800) */
+        background-image: url('https://images.unsplash.com/photo-1587135990924-1185493c200e?q=80&w=2072&auto=format&fit=crop');
+        background-size: cover;
+        background-attachment: fixed;
+        background-blend-mode: multiply; /* Blends the dark gray with the wood texture */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "date-fns/": "https://aistudiocdn.com/date-fns@^4.1.0/",
+    "date-fns": "https://aistudiocdn.com/date-fns@^4.1.0",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
